@@ -1,0 +1,14 @@
+com\mycompany\tetris\NextPiecePreview.class
+com\mycompany\tetris\GameTheme.class
+com\mycompany\tetris\Sounds.class
+com\mycompany\tetris\PieceGenerator.class
+com\mycompany\tetris\Board$1.class
+com\mycompany\tetris\Shape.class
+com\mycompany\tetris\Tetris.class
+com\mycompany\tetris\Shape$Tetrominoes.class
+com\mycompany\tetris\Board$2.class
+com\mycompany\tetris\Board.class
+com\mycompany\tetris\GameLayout.class
+com\mycompany\tetris\Board$TAdapter.class
+com\mycompany\tetris\ControlsScreen.class
+com\mycompany\tetris\GameStats.class
